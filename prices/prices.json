@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-16T11:38:05.920Z",
+ "updated": "2026-11-23T13:04:40.955Z",
  "source": "Aldi Süd, Produktseiten auf aldi-sued.de",
- "count": 52,
+ "count": 50,
  "items": {
   "quark": {
    "price": 1.19,
@@ -25,8 +25,7 @@
     "name": "Naturjoghurt 1 kg, 3,5 % Fett",
     "price": 1.59,
     "url": "https://www.aldi-sued.de/produkt/milsani-naturjoghurt-1-kg-3-5-fett-000000000415545001"
-   },
-   "changed": 0.9
+   }
   },
   "sojajoghurt": {
    "price": 0.99,
@@ -68,14 +67,6 @@
     "url": "https://www.aldi-sued.de/produkt/milsani-gouda-scheiben-400-g-000000000000554730"
    }
   },
-  "mozzarella": {
-   "price": 0.89,
-   "aldi": {
-    "name": "Mozzarella 125 g, Classic",
-    "price": 0.89,
-    "url": "https://www.aldi-sued.de/produkt/cucina-nobile-mozzarella-125-g-classic-000000000202689001"
-   }
-  },
   "feta": {
    "price": 1.27,
    "aldi": {
@@ -108,14 +99,6 @@
     "url": "https://www.aldi-sued.de/produkt/no-brand-aufschnitt-spezialitaeten-200-g-haehnchenbrust-000000000642894002"
    }
   },
-  "haehnchen": {
-   "price": 8.19,
-   "aldi": {
-    "name": "Hähnchenbrustfilet Teilstück 1 kg",
-    "price": 8.19,
-    "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchenbrustfilet-teilstueck-1-kg-000000000000211078"
-   }
-  },
   "pute": {
    "price": 5,
    "aldi": {
@@ -125,13 +108,13 @@
    }
   },
   "hack": {
-   "price": 3.99,
+   "price": 4.99,
    "aldi": {
     "name": "Hackfleisch gemischt 500 g",
-    "price": 3.99,
+    "price": 4.99,
     "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-hackfleisch-gemischt-500-g-000000000000648898"
    },
-   "changed": 4.99
+   "changed": 3.99
   },
   "rinderhack": {
    "price": 5.49,
@@ -294,13 +277,13 @@
    }
   },
   "mandeln": {
-   "price": 1.69,
+   "price": 2.49,
    "aldi": {
     "name": "Mandeln 200 g, Natur",
-    "price": 1.69,
+    "price": 2.49,
     "url": "https://www.aldi-sued.de/produkt/back-family-mandeln-200-g-natur-000000000000448033"
    },
-   "changed": 2.49
+   "changed": 1.69
   },
   "erdnuesse": {
    "price": 0.79,
@@ -391,13 +374,13 @@
    }
   },
   "mehl": {
-   "price": 0.45,
+   "price": 0.59,
    "aldi": {
     "name": "Qualitäts-Weizenmehl Type 405 1 kg",
-    "price": 0.45,
+    "price": 0.59,
     "url": "https://www.aldi-sued.de/produkt/back-family-qualitaets-weizenmehl-type-405-1-kg-000000000000188687"
    },
-   "changed": 0.59
+   "changed": 0.45
   },
   "sauerrahm": {
    "price": 0.59,
