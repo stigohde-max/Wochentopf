@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T13:04:40.955Z",
+ "updated": "2026-11-30T13:55:59.005Z",
  "source": "Aldi Süd, Produktseiten auf aldi-sued.de",
  "count": 50,
  "items": {
@@ -36,12 +36,13 @@
    }
   },
   "pudding": {
-   "price": 0.89,
+   "price": 0.59,
    "aldi": {
     "name": "High Protein Pudding 200 g, Schokolade",
-    "price": 0.89,
+    "price": 0.59,
     "url": "https://www.aldi-sued.de/produkt/milsani-high-protein-pudding-200-g-schokolade-000000000205159001"
-   }
+   },
+   "changed": 0.89
   },
   "eier": {
    "price": 2.33,
@@ -52,17 +53,18 @@
    }
   },
   "milch": {
-   "price": 0.85,
+   "price": 0.75,
    "aldi": {
     "name": "H-Milch 1,5 % haltbare fettarme Milch 1 l",
-    "price": 0.85,
+    "price": 0.75,
     "url": "https://www.aldi-sued.de/produkt/milsani-h-milch-1-5-haltbare-fettarme-milch-1-l-000000000000329344"
-   }
+   },
+   "changed": 0.85
   },
   "gouda": {
    "price": 2.45,
    "aldi": {
-    "name": "Gouda Scheiben, 400 g",
+    "name": "Gouda Scheiben 400 g",
     "price": 2.45,
     "url": "https://www.aldi-sued.de/produkt/milsani-gouda-scheiben-400-g-000000000000554730"
    }
@@ -113,8 +115,7 @@
     "name": "Hackfleisch gemischt 500 g",
     "price": 4.99,
     "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-hackfleisch-gemischt-500-g-000000000000648898"
-   },
-   "changed": 3.99
+   }
   },
   "rinderhack": {
    "price": 5.49,
@@ -282,8 +283,7 @@
     "name": "Mandeln 200 g, Natur",
     "price": 2.49,
     "url": "https://www.aldi-sued.de/produkt/back-family-mandeln-200-g-natur-000000000000448033"
-   },
-   "changed": 1.69
+   }
   },
   "erdnuesse": {
    "price": 0.79,
@@ -379,8 +379,7 @@
     "name": "Qualitäts-Weizenmehl Type 405 1 kg",
     "price": 0.59,
     "url": "https://www.aldi-sued.de/produkt/back-family-qualitaets-weizenmehl-type-405-1-kg-000000000000188687"
-   },
-   "changed": 0.45
+   }
   },
   "sauerrahm": {
    "price": 0.59,
