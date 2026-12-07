@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T13:55:59.005Z",
+ "updated": "2026-12-07T13:44:45.490Z",
  "source": "Aldi Süd, Produktseiten auf aldi-sued.de",
- "count": 50,
+ "count": 51,
  "items": {
   "quark": {
    "price": 1.19,
@@ -36,13 +36,13 @@
    }
   },
   "pudding": {
-   "price": 0.59,
+   "price": 0.89,
    "aldi": {
     "name": "High Protein Pudding 200 g, Schokolade",
-    "price": 0.59,
+    "price": 0.89,
     "url": "https://www.aldi-sued.de/produkt/milsani-high-protein-pudding-200-g-schokolade-000000000205159001"
    },
-   "changed": 0.89
+   "changed": 0.59
   },
   "eier": {
    "price": 2.33,
@@ -53,13 +53,13 @@
    }
   },
   "milch": {
-   "price": 0.75,
+   "price": 0.85,
    "aldi": {
     "name": "H-Milch 1,5 % haltbare fettarme Milch 1 l",
-    "price": 0.75,
+    "price": 0.85,
     "url": "https://www.aldi-sued.de/produkt/milsani-h-milch-1-5-haltbare-fettarme-milch-1-l-000000000000329344"
    },
-   "changed": 0.85
+   "changed": 0.75
   },
   "gouda": {
    "price": 2.45,
@@ -134,12 +134,13 @@
    }
   },
   "lachs": {
-   "price": 4.75,
+   "price": 3.75,
    "aldi": {
     "name": "Norwegische Lachsfiletportionen 500 g",
-    "price": 9.49,
+    "price": 7.49,
     "url": "https://www.aldi-sued.de/produkt/golden-seafood-norwegische-lachsfiletportionen-500-g-000000000000211003"
-   }
+   },
+   "changed": 4.75
   },
   "fischstaebchen": {
    "price": 2.99,
@@ -147,6 +148,14 @@
     "name": "Fischstäbchen 450 g",
     "price": 2.99,
     "url": "https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-450-g-000000000000191386"
+   }
+  },
+  "garnelen": {
+   "price": 2.77,
+   "aldi": {
+    "name": "Garnelen 720 g",
+    "price": 7.99,
+    "url": "https://www.aldi-sued.de/produkt/golden-seafood-garnelen-720-g-000000000000191673"
    }
   },
   "lachsRaeucher": {
@@ -198,12 +207,13 @@
    }
   },
   "spaghetti": {
-   "price": 0.69,
+   "price": 0.59,
    "aldi": {
     "name": "Spaghetti 500 g",
-    "price": 0.69,
+    "price": 0.59,
     "url": "https://www.aldi-sued.de/produkt/cucina-spaghetti-500-g-000000000000631119"
-   }
+   },
+   "changed": 0.69
   },
   "mie": {
    "price": 0.89,
@@ -222,12 +232,13 @@
    }
   },
   "lasagneplatten": {
-   "price": 1.19,
+   "price": 0.99,
    "aldi": {
     "name": "Lasagneblätter 500 g",
-    "price": 1.19,
+    "price": 0.99,
     "url": "https://www.aldi-sued.de/produkt/cucina-lasagneblaetter-500-g-000000000000635511"
-   }
+   },
+   "changed": 1.19
   },
   "spaetzle": {
    "price": 1.69,
@@ -318,12 +329,13 @@
    }
   },
   "salami": {
-   "price": 1.85,
+   "price": 1.59,
    "aldi": {
     "name": "Herzhafte Edelsalami 150 g",
-    "price": 1.39,
+    "price": 1.19,
     "url": "https://www.aldi-sued.de/produkt/gut-drei-eichen-herzhafte-edelsalami-150-g-000000000000620333"
-   }
+   },
+   "changed": 1.85
   },
   "bratwurst": {
    "price": 2.59,
