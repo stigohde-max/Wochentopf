@@ -61,5 +61,21 @@
  "sauerrahm": {"slugs": ["milsani-saure-sahne-200-g"]},
  "pizzateig": {"slugs": ["cucina-pizzateig-550-g", "cucina-xxl-pizzateig-550-g"]},
  "proteinriegel": {"slugs": ["aldi-sports-high-protein-riegel-3-x-45-g-nougat"]},
- "gurke": {"slugs": ["no-brand-gurke-stueck"], "pack": true}
+ "gurke": {"slugs": ["no-brand-gurke-stueck"], "pack": true},
+ "muesli": {"slugs": ["golden-bridge-muesli-750-g-fruechte"]},
+ "frischkaese": {"slugs": ["milsani-frischkaese-300-g-natur"]},
+ "seelachs": {"slugs": ["golden-seafood-alaska-seelachsfilets-1-kg"]},
+ "tofu": {"slugs": ["my-vay-bio-tofu-natur-400-g"]},
+ "linsen": {"slugs": ["bio-bio-huelsenfruechte-500-g-rote-linsen"]},
+ "wraps": {"slugs": ["goldaehren-weizen-wraps-496-g"]},
+ "erbsen": {"slugs": ["all-seasons-gemuesesortiment-1-kg-erbsen"]},
+ "champignons": {"slugs": ["natur-lieblinge-champignons-braun-400-g"]},
+ "croissant": {"slugs": ["wonnemeyer-fruehstuecksbackwaren-340-g-croissants"]},
+ "apfelmus": {"slugs": ["sweet-valley-apfelmus-360-g-apfel"]},
+ "kochsahne": {"slugs": ["milsani-creme-a-la-cuisine-kochsahne-250-ml"]},
+ "gyros": {"slugs": ["meine-metzgerei-schweine-gyros-500-g"]},
+ "burgerBrot": {"slugs": ["goldaehren-brioche-burger-broetchen-300-g"]},
+ "tortellini": {"slugs": ["cucina-frische-tortellini-300-g-ricotta-tomate"]},
+ "honig": {"slugs": ["bio-bio-honig-500-g-fluessig"]},
+ "orangensaft": {"slugs": ["bio-bio-orangensaft-1-l"]}
 }
