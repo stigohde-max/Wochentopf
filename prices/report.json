@@ -1,20 +1,292 @@
 {
- "at": "2026-12-22T16:31:04.600Z",
- "found": 50,
- "of": 61,
+ "at": "2026-12-22T16:33:16.593Z",
+ "found": 55,
+ "of": 62,
  "kept": 0,
  "log": [
   "https://www.aldi-sued.de/sitemap_products.xml: 808782 Zeichen, 5580 Einträge, 5580 Produkte",
   "huettenkaese: nicht im Sortiment",
-  "reibekaese: nicht im Sortiment, ähnlich: hofburger-gouda-jung-250-g-000000000000449460, milsani-gouda-250-g-gerieben-000000000000474280, hofburger-mozzarella-gerieben-250-g-000000000000477319",
-  "mozzarella: nicht im Sortiment, ähnlich: cucina-nobile-mozzarella-rolle-400-g-000000000000203954, cucina-mozzarella-125-g-classic-000000000202689001, wonnemeyer-salat-menue-classic-350-g-tomate-mozzarella-000000000571144002, speisezeit-snacks-classic-250-g-mozzarella-sticks-000000000674096001",
   "haehnchen: kein Preis auf meine-metzgerei-haehnchenbrustfilet-teilstueck-1-kg-000000000000211078",
   "kichererbsen: kein Preis auf king-s-crown-kichererbsen-265-g-000000000000625269",
   "tomatenDose: kein Preis auf king-s-crown-tomaten-gehackt-400-g-000000000000193761",
   "reisnudeln: nicht im Sortiment",
-  "beeren: nicht im Sortiment, ähnlich: all-seasons-gemuesesortiment-1-kg-erbsen-000000000269837001, all-seasons-gemuesesortiment-1-kg-kaisergemuese-000000000269837005, all-seasons-obst-sortiment-750-g-erdbeeren-000000000286598002, all-seasons-obst-sortiment-750-g-sommerfrucht-000000000286598003",
   "blumenkohl: nicht im Sortiment, ähnlich: no-brand-gurke-stueck-000000000000229921, no-brand-mango-stueck-000000000000457125, no-brand-kleine-schaetze-zitronen-stueck-000000000000230672, no-brand-rainbow-rosen-24-stueck-kalt-000000000686818001",
-  "speck: verworfen, 3.74 € statt etwa 1.49 € (Bacon-Streifen 100 g)",
-  "pizzateig: nicht im Sortiment, ähnlich: cucina-pizzateig-mit-tomatensosse-600-g-classic-000000000211994001, cucina-pizzateig-550-g-000000000000211639"
- ]
+  "speck: verworfen, 3.74 € statt etwa 1.49 € (Bacon-Streifen 100 g)"
+ ],
+ "ideas": {
+  "hafer": [
+   "nur-nur-natur-bio-haferflocken-zart-500-g"
+  ],
+  "muesli": [
+   "corny-muesli-riegel-schoko-150-g",
+   "golden-bridge-muesli-750-g-schoko",
+   "golden-bridge-muesli-750-g-fruechte",
+   "bio-bio-basis-muesli-750-g-5-kornmix",
+   "balisto-balisto-8er-pack-148-g-muesli",
+   "bio-bio-basis-muesli-500-g-cereal-mix",
+   "corny-muesli-riegel-schoko-light-120-g",
+   "corny-muesli-riegel-schoko-banane-150-g"
+  ],
+  "sojadrink": [],
+  "frischkaese": [
+   "buko-frischkaese-300-g-leicht",
+   "buko-frischkaese-300-g-sahnig",
+   "milsani-frischkaese-300-g-natur",
+   "milsani-frischkaese-300-g-kraeuter",
+   "bio-bio-koerniger-frischkaese-200-g",
+   "buko-frischkaese-300-g-indian-curry",
+   "milsani-frischkaesering-125-g-ananas",
+   "almette-frischkaese-fass-150-g-natur"
+  ],
+  "seelachs": [
+   "axe-bodyspray-250-ml-alaska",
+   "axe-3-in-1-duschgel-400-ml-alaska",
+   "golden-seafood-alaska-seelachsfilets-1-kg",
+   "golden-seafood-alaska-seelachs-0-8-kg-paniert",
+   "golden-seafood-alaska-seelachs-0-6-kg-muellerin",
+   "gourmet-finest-cuisine-alaska-wildfisch-170-g-lachs-senf-honig-dill",
+   "gourmet-finest-cuisine-alaska-wildfisch-170-g-geraeucherter-seelachs",
+   "gourmet-finest-cuisine-alaska-wildfisch-170-g-lachs-tomate-cranberry"
+  ],
+  "tofu": [
+   "my-vay-bio-tofu-natur-400-g",
+   "my-vay-bio-tofu-geraeuchert-360-g"
+  ],
+  "soja": [
+   "kikkoman-sojasauce-500-ml",
+   "my-vay-sojaghurt-0-5-kg-mango",
+   "my-vay-sojaghurt-0-5-kg-vanille",
+   "my-vay-sojaghurt-0-5-kg-natur-ungesuesst",
+   "alpro-soja-joghurtalternative-natur-400-g",
+   "snack-time-onigiri-100-g-shiitake-sojasauce",
+   "asia-green-garden-soja-sauce-250-ml-classic",
+   "asia-green-garden-soja-sauce-250-ml-salzreduziert"
+  ],
+  "linsen": [
+   "no-brand-roter-gluehwein-1-l",
+   "king-s-crown-rote-bete-430-g",
+   "king-s-crown-rote-kidney-bohnen-255-g",
+   "bio-bio-huelsenfruechte-500-g-rote-linsen",
+   "almare-fisch-feinkostsalate-200-g-rote-beete",
+   "gourmet-finest-cuisine-reis-500-g-roter-reis",
+   "nur-nur-natur-bio-gemuesesaefte-0-75-l-rote-bete",
+   "bbq-haehnchensteaks-mariniert-550-g-rote-paprika"
+  ],
+  "bohnenTomate": [
+   "no-brand-weisser-burgunder-0-75-l",
+   "fritz-keller-weisser-burgunder-0-75-l",
+   "no-brand-weisser-burgunder-qba-0-75-l",
+   "choceur-sahne-weisse-200-g-alpen-sahne",
+   "choceur-sahne-weisse-200-g-herbe-sahne",
+   "choceur-sahne-weisse-200-g-feine-weisse",
+   "choceur-sahne-weisse-200-g-kaffee-sahne",
+   "storck-toffifee-125-g-weisse-schokolade"
+  ],
+  "reis": [
+   "bon-ri-express-reis-pur-250-g-langkornreis",
+   "ben-s-original-expressreis-220-g-langkornreis"
+  ],
+  "bulgur": [],
+  "couscous": [
+   "almare-thunfischsalate-160-g-couscous"
+  ],
+  "nudeln": [],
+  "kartoffeln": [
+   "landfreude-kartoffelpueree-345-g",
+   "meine-backwelt-kartoffelkruestchen",
+   "goldaehren-kartoffelkruestchen-480-g",
+   "landfreude-kartoffelknoedel-mini-400-g",
+   "cucina-gnocchi-vielfalt-kartoffel-600-g",
+   "speisezeit-kartoffelwedges-750-g-paprika",
+   "crofton-kuechenhelfer-kartoffel-stampfer",
+   "speisezeit-kartoffelgerichte-400-g-roesti"
+  ],
+  "suesskartoffel": [
+   "speisezeit-suesskartoffelpommes-500-g",
+   "cucina-gnocchi-vielfalt-suesskartoffel-400-g",
+   "my-vay-bio-gemueseaufstrich-180-g-suesskartoffel-zucchini",
+   "landfreude-feine-schwaebische-schupfnudeln-400-g-suesskartoffel"
+  ],
+  "wraps": [
+   "goldaehren-weizen-wraps-496-g",
+   "goldaehren-weizenbroetchen-0-3-kg",
+   "golden-toast-sandwich-750-g-weizen",
+   "bio-bio-landbroetchen-250-g-weizen",
+   "diamant-weizenmehl-type-405-2-5-kg",
+   "goldaehren-weizen-sandwichtoast-750-g",
+   "no-brand-eifeler-weizenmischbrot-400-g",
+   "goldaehren-rosenbroetchen-510-g-weizen"
+  ],
+  "erdnuss": [],
+  "banane": [
+   "milsani-milchdrink-500-ml-banane",
+   "mueller-muellermilch-400-ml-banane",
+   "mucci-my-moments-900-ml-bananen-split",
+   "corny-muesli-riegel-schoko-banane-150-g",
+   "choceur-schoko-gelee-250-g-gelee-bananen",
+   "mamia-bio-bio-mini-maisstangen-30-g-banane",
+   "milsani-frucht-junior-400-g-erdbeere-banane",
+   "rio-d-oro-smoothie-250-ml-ananas-banane-kokos"
+  ],
+  "apfel": [
+   "king-s-crown-rotkohl-mix-400-g-rotkohl-mit-aepfeln"
+  ],
+  "brokkoli": [
+   "natur-lieblinge-brokkoli-500-g",
+   "nur-nur-natur-bio-suppen-375-ml-brokkoli",
+   "asia-green-garden-fruehlingsrollen-huhn-mit-brokkoli-400-g",
+   "meine-metzgerei-haehnchen-ofenschale-450-g-hollandaise-brokkoli",
+   "frosta-high-protein-fertiggericht-500-g-haehnchen-mit-reis-brokkoli"
+  ],
+  "erbsen": [
+   "bio-bio-gemuese-pasta-250-g-erbse-penne",
+   "all-seasons-gemuesesortiment-1-kg-erbsen",
+   "bio-bio-suppe-eintopf-400-g-erbseneintopf",
+   "bio-bio-gemuesesortiment-750-g-junge-erbsen"
+  ],
+  "spinat": [
+   "bio-bio-gemuesesortiment-750-g-blattspinat"
+  ],
+  "paprika": [
+   "le-gusto-paprika-scharf-50-g",
+   "sunsnacks-chips-200-g-paprika",
+   "lorenz-crunchips-220-g-paprika",
+   "pringles-pringles-185-g-paprika",
+   "sunsnacks-hurricorn-125-g-paprika",
+   "chio-tortillas-110-g-wild-paprika",
+   "natur-lieblinge-paprika-rot-500-g",
+   "sunsnacks-light-chips-150-g-paprika"
+  ],
+  "zucchini": [
+   "my-vay-bio-gemueseaufstrich-180-g-suesskartoffel-zucchini"
+  ],
+  "champignons": [
+   "pizz-ah-baguettes-6-x-125-g-champignons",
+   "natur-lieblinge-champignons-braun-400-g",
+   "king-s-crown-champignons-1-wahl-in-scheiben-170-g",
+   "delikato-gourmet-saucen-340-ml-champignon-steinpilz",
+   "gut-drei-eichen-aspik-aufschnitt-200-g-schinkensuelze-mit-champignons",
+   "speisezeit-pasta-fertiggerichte-750-g-tagliatelle-kraeuterrahm-champignons"
+  ],
+  "tomaten": [],
+  "karotten": [
+   "nur-nur-natur-bio-suppe-375-ml-karotte-ingwer",
+   "nur-nur-natur-bio-gemuesesaefte-0-75-l-karotte",
+   "cachet-premium-katzenfutter-nass-415-g-huhn-karotte",
+   "nur-nur-natur-bio-sauerkonserven-190-g-karottensalat"
+  ],
+  "zwiebeln": [
+   "gourmet-zwiebelbraten-1-kg",
+   "gardenline-zwiebelpflanzen-jetfire",
+   "gardenline-zwiebelpflanzen-big-smile",
+   "almare-matjesfilets-edel-236-g-zwiebel",
+   "gardenline-zwiebelpflanzen-tete-boucle",
+   "gardenline-zwiebelpflanzen-tete-a-tete",
+   "king-s-crown-crispy-crunch-180-g-zwiebel",
+   "gut-drei-eichen-zwiebelmettwurst-120-g-pikant"
+  ],
+  "croissant": [
+   "meine-kuchenwelt-butter-croissants-200-g",
+   "wonnemeyer-fruehstuecksbackwaren-340-g-croissants"
+  ],
+  "fladenbrot": [],
+  "butter": [
+   "milsani-butterschmalz-500-g",
+   "bio-bio-buttergemuese-300-g",
+   "goldaehren-buttertoast-500-g",
+   "milsani-irische-butter-250-g",
+   "biscotto-butterwaffeln-240-g",
+   "no-brand-butter-genuss-250-g",
+   "meine-backwelt-buttercroissant",
+   "milsani-reine-buttermilch-500-g"
+  ],
+  "honig": [
+   "bio-bio-honig-500-g-cremig",
+   "bio-bio-honig-500-g-fluessig",
+   "maille-dijon-senf-senf-mit-honig",
+   "lacura-duschcreme-400-ml-milch-honig",
+   "farmer-snack-mandeln-150-g-honig-salz",
+   "wonnemeyer-dressing-250-ml-senf-honig",
+   "bio-honig-im-dosierspender-340-g-mild",
+   "lacura-fluessigseife-500-ml-milch-honig"
+  ],
+  "orangensaft": [
+   "bio-bio-orangensaft-1-l",
+   "valensina-orangensaft-1-l",
+   "nur-nur-natur-bio-orangensaft-0-75-l"
+  ],
+  "apfelmus": [
+   "sweet-valley-apfelmus-360-g-apfel",
+   "sweet-valley-apfelmus-360-g-birne",
+   "sweet-valley-apfelmus-360-g-sanddorn",
+   "bio-bio-apfelmus-ohne-zuckerzusatz-360-g"
+  ],
+  "kochsahne": [
+   "milsani-creme-a-la-cuisine-kochsahne-250-ml-7",
+   "milsani-creme-a-la-cuisine-kochsahne-250-ml-15"
+  ],
+  "lauch": [
+   "wagner-flammkuchen-320-g-kaese-lauch"
+  ],
+  "aubergine": [
+   "my-vay-vegane-bio-streichcreme-180-g-aubergine",
+   "gourmet-italienische-premium-pasta-250-g-aubergine-tomate-ricotta"
+  ],
+  "kuerbis": [],
+  "fruehlingszwiebeln": [],
+  "quinoa": [
+   "bio-bio-knusperknaecke-150-g-dinkel-quinoa",
+   "my-vay-bio-gemueseaufstrich-180-g-tomate-quinoa",
+   "wonnemeyer-salat-menue-classic-350-g-quinoa-mit-ziegenkaese-schinken"
+  ],
+  "salat": [],
+  "avocado": [
+   "wonnemeyer-sushi-maki-mix-120-g-avocado",
+   "le-gusto-bio-hi-spice-gewuerzmischung-avocado-gewuerzsalz-60-g"
+  ],
+  "heidelbeeren": [
+   "all-seasons-heidelbeeren-500-g",
+   "ehrmann-almighurt-150-g-heidelbeere",
+   "bauer-der-grosse-bauer-250-g-heidelbeere",
+   "bio-bio-obstsortiment-300-g-heidelbeeren",
+   "milsani-sahne-kefir-frucht-250-g-heidelbeere",
+   "meine-kuchenwelt-heidelbeer-quarkstrudel-500-g",
+   "lyttos-fruchtjoghurt-griechischer-art-600-g-heidelbeere",
+   "nur-nur-natur-bio-shot-95-ml-ingwer-heidelbeere-brombeere"
+  ],
+  "rindersteak": [],
+  "gyros": [
+   "meine-metzgerei-schweine-gyros-500-g"
+  ],
+  "burgerPatties": [
+   "bbq-rinder-cevapcici-400-g",
+   "bio-bio-rinder-burger-260-g",
+   "-fair-gut-rindergulasch-xxl",
+   "bio-bio-rinder-gulasch-400-g",
+   "meine-metzgerei-rindergulasch-500-g",
+   "-fair-gut-rinder-hackfleisch-xxl-1-kg",
+   "gourmet-rinderfilet-am-stueck-ca-1-kg",
+   "gourmet-finest-cuisine-rinderfond-400-ml"
+  ],
+  "burgerBrot": [
+   "bio-bio-rinder-burger-260-g",
+   "jack-s-farm-beef-burger-500-g",
+   "speisezeit-cheese-burger-balls-192-g",
+   "jack-s-farm-crunchy-chicken-burger-400-g",
+   "meine-metzgerei-chicken-burger-xxl-800-g",
+   "goldaehren-brioche-burger-broetchen-300-g",
+   "goldaehren-brioche-burger-buns-mit-lauge-300-g",
+   "my-vay-veganes-burger-sortiment-227-g-american-burger"
+  ],
+  "halloumi": [],
+  "tortellini": [
+   "frosta-fertiggericht-800-g-tortellini-xxl",
+   "cucina-frische-tortellini-300-g-chili-paprika",
+   "cucina-frische-tortellini-300-g-ricotta-tomate",
+   "cucina-frische-tortellini-300-g-ziegenkaese-honig"
+  ],
+  "edamame": [
+   "snack-time-onigiri-100-g-lachs-edamamebohnen"
+  ]
+ }
 }

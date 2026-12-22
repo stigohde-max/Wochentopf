@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T16:31:04.598Z",
+ "updated": "2026-12-22T16:33:16.592Z",
  "source": "aldi-sued.de",
- "count": 50,
+ "count": 55,
  "items": {
   "quark": {
    "price": 1.19,
@@ -450,6 +450,51 @@
     "name": "High Protein Riegel 3 x 45 g, Nougat",
     "price": 2.79,
     "url": "https://www.aldi-sued.de/produkt/aldi-sports-high-protein-riegel-3-x-45-g-nougat-000000000659476001"
+   },
+   "seen": "2026-12-22"
+  },
+  "reibekaese": {
+   "price": 1.43,
+   "aldi": {
+    "name": "Gouda 250 g, gerieben",
+    "price": 1.79,
+    "url": "https://www.aldi-sued.de/produkt/milsani-gouda-250-g-gerieben-000000000000474280"
+   },
+   "seen": "2026-12-22"
+  },
+  "mozzarella": {
+   "price": 0.89,
+   "aldi": {
+    "name": "Mozzarella 125 g, Classic",
+    "price": 0.89,
+    "url": "https://www.aldi-sued.de/produkt/cucina-mozzarella-125-g-classic-000000000202689001"
+   },
+   "seen": "2026-12-22"
+  },
+  "beeren": {
+   "price": 3.29,
+   "aldi": {
+    "name": "Obst-Sortiment 750 g, Sommerfrucht",
+    "price": 3.29,
+    "url": "https://www.aldi-sued.de/produkt/all-seasons-obst-sortiment-750-g-sommerfrucht-000000000286598003"
+   },
+   "seen": "2026-12-22"
+  },
+  "pizzateig": {
+   "price": 0.94,
+   "aldi": {
+    "name": "Pizzateig 550 g",
+    "price": 1.29,
+    "url": "https://www.aldi-sued.de/produkt/cucina-pizzateig-550-g-000000000000211639"
+   },
+   "seen": "2026-12-22"
+  },
+  "gurke": {
+   "price": 0.66,
+   "aldi": {
+    "name": "Gurke, Stück",
+    "price": 0.66,
+    "url": "https://www.aldi-sued.de/produkt/no-brand-gurke-stueck-000000000000229921"
    },
    "seen": "2026-12-22"
   }
