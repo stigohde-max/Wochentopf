@@ -1,5 +1,5 @@
 // Offline copy of the app. build.mjs fills in version and files.
-const CACHE = "wochentopf-bf063c0064", FILES = ["./","manifest.webmanifest","icons/icon.svg","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","fonts/bricolage.woff2","fonts/figtree.woff2","fonts/plexmono-400.woff2","fonts/plexmono-600.woff2"];
+const CACHE = "wochentopf-9d69159fbf", FILES = ["./","manifest.webmanifest","icons/icon.svg","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","fonts/bricolage.woff2","fonts/figtree.woff2","fonts/plexmono-400.woff2","fonts/plexmono-600.woff2"];
 const PATIENCE = 2500; // ms to wait for a weak connection before the saved copy is shown
 
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));

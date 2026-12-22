@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T19:33:12.638Z",
- "source": "Aldi Süd, Produktseiten auf aldi-sued.de",
+ "updated": "2026-12-22T16:31:04.598Z",
+ "source": "aldi-sued.de",
  "count": 50,
  "items": {
   "quark": {
@@ -9,7 +9,8 @@
     "name": "Speisequark Magerstufe 500 g, 0,3 %",
     "price": 1.19,
     "url": "https://www.aldi-sued.de/produkt/milsani-speisequark-magerstufe-500-g-0-3-000000000000558481"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "skyr": {
    "price": 1.16,
@@ -17,7 +18,8 @@
     "name": "Skyr 500 g",
     "price": 1.29,
     "url": "https://www.aldi-sued.de/produkt/milsani-skyr-500-g-000000000000203092"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "joghurt": {
    "price": 0.8,
@@ -25,7 +27,8 @@
     "name": "Naturjoghurt 1 kg, 3,5 % Fett",
     "price": 1.59,
     "url": "https://www.aldi-sued.de/produkt/milsani-naturjoghurt-1-kg-3-5-fett-000000000415545001"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "sojajoghurt": {
    "price": 0.99,
@@ -33,7 +36,8 @@
     "name": "Sojaghurt 0,5 kg, Natur ungesüßt",
     "price": 0.99,
     "url": "https://www.aldi-sued.de/produkt/my-vay-sojaghurt-0-5-kg-natur-ungesuesst-000000000318014005"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "pudding": {
    "price": 0.89,
@@ -41,7 +45,8 @@
     "name": "High Protein Pudding 200 g, Schokolade",
     "price": 0.89,
     "url": "https://www.aldi-sued.de/produkt/milsani-high-protein-pudding-200-g-schokolade-000000000205159001"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "eier": {
    "price": 2.33,
@@ -49,7 +54,8 @@
     "name": "Eier aus Bodenhaltung, 18er-Packung",
     "price": 4.19,
     "url": "https://www.aldi-sued.de/produkt/landfreude-eier-aus-bodenhaltung-18er-packung-000000000000294938"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "milch": {
    "price": 0.85,
@@ -57,7 +63,8 @@
     "name": "H-Milch 1,5 % haltbare fettarme Milch 1 l",
     "price": 0.85,
     "url": "https://www.aldi-sued.de/produkt/milsani-h-milch-1-5-haltbare-fettarme-milch-1-l-000000000000329344"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "gouda": {
    "price": 2.45,
@@ -65,7 +72,8 @@
     "name": "Gouda Scheiben 400 g",
     "price": 2.45,
     "url": "https://www.aldi-sued.de/produkt/milsani-gouda-scheiben-400-g-000000000000554730"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "feta": {
    "price": 1.27,
@@ -73,7 +81,8 @@
     "name": "Hirtenkäse, 250 g",
     "price": 1.59,
     "url": "https://www.aldi-sued.de/produkt/lyttos-hirtenkaese-250-g-000000000204547002"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "hummus": {
    "price": 0.79,
@@ -81,15 +90,17 @@
     "name": "Hummus 200 g, Natur",
     "price": 0.79,
     "url": "https://www.aldi-sued.de/produkt/wonnemeyer-hummus-200-g-natur-000000000202835002"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "schinken": {
-   "price": 2.65,
+   "price": 2.12,
    "aldi": {
     "name": "Buffet-Kochschinken 150 g",
-    "price": 1.99,
+    "price": 1.59,
     "url": "https://www.aldi-sued.de/produkt/gut-drei-eichen-buffet-kochschinken-150-g-000000000203701002"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "haehnchenAufschnitt": {
    "price": 1.99,
@@ -97,7 +108,8 @@
     "name": "Aufschnitt-Spezialitäten 200 g, Hähnchenbrust",
     "price": 2.65,
     "url": "https://www.aldi-sued.de/produkt/no-brand-aufschnitt-spezialitaeten-200-g-haehnchenbrust-000000000642894002"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "pute": {
    "price": 5,
@@ -105,7 +117,8 @@
     "name": "Putenbrustfilet 800 g",
     "price": 9.99,
     "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-putenbrustfilet-800-g-000000000000488109"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "hack": {
    "price": 4.99,
@@ -113,7 +126,8 @@
     "name": "Hackfleisch gemischt 500 g",
     "price": 4.99,
     "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-hackfleisch-gemischt-500-g-000000000000648898"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "rinderhack": {
    "price": 5.49,
@@ -121,7 +135,8 @@
     "name": "Hackfleisch vom Rind 800 g",
     "price": 8.79,
     "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-hackfleisch-vom-rind-800-g-000000000000550926"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "thunfisch": {
    "price": 1.29,
@@ -129,7 +144,8 @@
     "name": "Thunfischfilets in Sonnenblumenöl 185 g",
     "price": 1.29,
     "url": "https://www.aldi-sued.de/produkt/almare-seafood-thunfischfilets-in-sonnenblumenoel-185-g-000000000000634091"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "lachs": {
    "price": 4.75,
@@ -138,7 +154,7 @@
     "price": 9.49,
     "url": "https://www.aldi-sued.de/produkt/golden-seafood-norwegische-lachsfiletportionen-500-g-000000000000211003"
    },
-   "changed": 3.75
+   "seen": "2026-12-22"
   },
   "fischstaebchen": {
    "price": 2.99,
@@ -146,7 +162,8 @@
     "name": "Fischstäbchen 450 g",
     "price": 2.99,
     "url": "https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-450-g-000000000000191386"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "garnelen": {
    "price": 2.77,
@@ -154,15 +171,17 @@
     "name": "Garnelen 720 g",
     "price": 7.99,
     "url": "https://www.aldi-sued.de/produkt/golden-seafood-garnelen-720-g-000000000000191673"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "lachsRaeucher": {
-   "price": 4.29,
+   "price": 3.59,
    "aldi": {
     "name": "Räucherlachs 200 g",
-    "price": 4.29,
+    "price": 3.59,
     "url": "https://www.aldi-sued.de/produkt/almare-raeucherlachs-200-g-000000000000107223"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "kidney": {
    "price": 0.69,
@@ -170,23 +189,26 @@
     "name": "Rote Kidney Bohnen 255 g",
     "price": 0.69,
     "url": "https://www.aldi-sued.de/produkt/king-s-crown-rote-kidney-bohnen-255-g-000000000000622583"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "mais": {
-   "price": 0.89,
+   "price": 0.69,
    "aldi": {
     "name": "Sonnenmais 285 g",
-    "price": 0.89,
+    "price": 0.69,
     "url": "https://www.aldi-sued.de/produkt/king-s-crown-sonnenmais-285-g-000000000000192131"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "passiert": {
-   "price": 0.65,
+   "price": 0.49,
    "aldi": {
     "name": "Passierte Tomaten 500 g",
-    "price": 0.65,
+    "price": 0.49,
     "url": "https://www.aldi-sued.de/produkt/king-s-crown-passierte-tomaten-500-g-000000000000263580"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "kokosmilch": {
    "price": 1.19,
@@ -194,7 +216,8 @@
     "name": "Kokosnussmilch 400 ml",
     "price": 1.19,
     "url": "https://www.aldi-sued.de/produkt/asia-green-garden-kokosnussmilch-400-ml-000000000191455001"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "pesto": {
    "price": 0.99,
@@ -202,7 +225,8 @@
     "name": "Pesto 190 g, Genovese",
     "price": 0.99,
     "url": "https://www.aldi-sued.de/produkt/cucina-pesto-190-g-genovese-000000000603835002"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "spaghetti": {
    "price": 0.59,
@@ -210,7 +234,8 @@
     "name": "Spaghetti 500 g",
     "price": 0.59,
     "url": "https://www.aldi-sued.de/produkt/cucina-spaghetti-500-g-000000000000631119"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "mie": {
    "price": 0.89,
@@ -218,7 +243,8 @@
     "name": "Mie-Nudeln 250 g",
     "price": 0.89,
     "url": "https://www.aldi-sued.de/produkt/asia-green-garden-mie-nudeln-250-g-000000000000664473"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "gnocchi": {
    "price": 0.99,
@@ -226,7 +252,8 @@
     "name": "Gnocchi 500 g",
     "price": 0.99,
     "url": "https://www.aldi-sued.de/produkt/cucina-gnocchi-500-g-000000000635994003"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "lasagneplatten": {
    "price": 0.99,
@@ -234,7 +261,8 @@
     "name": "Lasagneblätter 500 g",
     "price": 0.99,
     "url": "https://www.aldi-sued.de/produkt/cucina-lasagneblaetter-500-g-000000000000635511"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "spaetzle": {
    "price": 1.69,
@@ -242,7 +270,8 @@
     "name": "Eierspätzle 500 g",
     "price": 1.69,
     "url": "https://www.aldi-sued.de/produkt/landfreude-eierspaetzle-500-g-000000000211588001"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "brot": {
    "price": 1.49,
@@ -250,7 +279,8 @@
     "name": "Rheinisches Vollkornbrot, fein 400 g",
     "price": 1.19,
     "url": "https://www.aldi-sued.de/produkt/zitterwaelder-rheinisches-vollkornbrot-fein-400-g-000000000000187722"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "toast": {
    "price": 0.89,
@@ -258,7 +288,8 @@
     "name": "Vollkorntoast 500 g",
     "price": 0.89,
     "url": "https://www.aldi-sued.de/produkt/goldaehren-vollkorntoast-500-g-000000000000188682"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "knaecke": {
    "price": 1.29,
@@ -266,7 +297,8 @@
     "name": "Knäckebrot 250 g, Vollkorn",
     "price": 1.29,
     "url": "https://www.aldi-sued.de/produkt/goldaehren-knaeckebrot-250-g-vollkorn-000000000187193001"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "broetchen": {
    "price": 0.76,
@@ -274,7 +306,8 @@
     "name": "Sonntagsbrötchen 560 g, Weizen",
     "price": 1.19,
     "url": "https://www.aldi-sued.de/produkt/goldaehren-sonntagsbroetchen-560-g-weizen-000000000000187167"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "nuesse": {
    "price": 2.99,
@@ -282,7 +315,8 @@
     "name": "Premium Nuss-Mix 200 g, Fein",
     "price": 2.99,
     "url": "https://www.aldi-sued.de/produkt/farmer-naturals-premium-nuss-mix-200-g-fein-000000000184814001"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "mandeln": {
    "price": 2.49,
@@ -290,7 +324,8 @@
     "name": "Mandeln 200 g, Natur",
     "price": 2.49,
     "url": "https://www.aldi-sued.de/produkt/back-family-mandeln-200-g-natur-000000000000448033"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "erdnuesse": {
    "price": 0.79,
@@ -298,7 +333,8 @@
     "name": "Erdnüsse 200 g",
     "price": 0.79,
     "url": "https://www.aldi-sued.de/produkt/farmer-erdnuesse-200-g-000000000000537829"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "gemuesemix": {
    "price": 1.99,
@@ -306,7 +342,8 @@
     "name": "Pfannengemüse 750 g, Italienische Art",
     "price": 1.99,
     "url": "https://www.aldi-sued.de/produkt/all-seasons-pfannengemuese-750-g-italienische-art-000000000577449001"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "marmelade": {
    "price": 1.59,
@@ -314,7 +351,8 @@
     "name": "Erdbeerkonfitüre 450 g",
     "price": 1.59,
     "url": "https://www.aldi-sued.de/produkt/grandessa-erdbeerkonfituere-450-g-000000000000649385"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "nutella": {
    "price": 1.99,
@@ -322,7 +360,8 @@
     "name": "Nuss-Nougat-Creme 400 g",
     "price": 1.99,
     "url": "https://www.aldi-sued.de/produkt/nusskati-nuss-nougat-creme-400-g-000000000000549987"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "salami": {
    "price": 1.85,
@@ -331,7 +370,7 @@
     "price": 1.39,
     "url": "https://www.aldi-sued.de/produkt/gut-drei-eichen-herzhafte-edelsalami-150-g-000000000000620333"
    },
-   "changed": 1.59
+   "seen": "2026-12-22"
   },
   "bratwurst": {
    "price": 2.59,
@@ -339,7 +378,8 @@
     "name": "Grobe Schweine-Bratwurst 400 g",
     "price": 2.59,
     "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-grobe-schweine-bratwurst-400-g-000000000000211584"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "schnitzel": {
    "price": 4.69,
@@ -347,7 +387,8 @@
     "name": "Schweine Schnitzel 400 g",
     "price": 3.75,
     "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-schweine-schnitzel-400-g-000000000000341864"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "haehnchenschenkel": {
    "price": 6.65,
@@ -355,7 +396,8 @@
     "name": "Hähnchen-Unterkeulen 600 g",
     "price": 3.99,
     "url": "https://www.aldi-sued.de/produkt/meine-metzgerei-haehnchen-unterkeulen-600-g-000000000000211363"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "falafel": {
    "price": 2.24,
@@ -363,7 +405,8 @@
     "name": "Vegane Falafel 200 g",
     "price": 1.79,
     "url": "https://www.aldi-sued.de/produkt/my-vay-vegane-falafel-200-g-000000000505846001"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "pizzaTK": {
    "price": 2.99,
@@ -371,15 +414,17 @@
     "name": "Holzofen Pizza, Tricolore 350 g",
     "price": 2.99,
     "url": "https://www.aldi-sued.de/produkt/pizz-ah-holzofen-pizza-tricolore-350-g-000000000191556001"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "rotkohl": {
-   "price": 1.56,
+   "price": 1.21,
    "aldi": {
     "name": "Rotkohl-Mix 400 g, Rotkohl",
-    "price": 0.89,
+    "price": 0.69,
     "url": "https://www.aldi-sued.de/produkt/king-s-crown-rotkohl-mix-400-g-rotkohl-000000000679753001"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "mehl": {
    "price": 0.59,
@@ -387,7 +432,8 @@
     "name": "Qualitäts-Weizenmehl Type 405 1 kg",
     "price": 0.59,
     "url": "https://www.aldi-sued.de/produkt/back-family-qualitaets-weizenmehl-type-405-1-kg-000000000000188687"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "sauerrahm": {
    "price": 0.59,
@@ -395,7 +441,8 @@
     "name": "Saure Sahne 200 g",
     "price": 0.59,
     "url": "https://www.aldi-sued.de/produkt/milsani-saure-sahne-200-g-000000000000202485"
-   }
+   },
+   "seen": "2026-12-22"
   },
   "proteinriegel": {
    "price": 0.93,
@@ -403,7 +450,8 @@
     "name": "High Protein Riegel 3 x 45 g, Nougat",
     "price": 2.79,
     "url": "https://www.aldi-sued.de/produkt/aldi-sports-high-protein-riegel-3-x-45-g-nougat-000000000659476001"
-   }
+   },
+   "seen": "2026-12-22"
   }
  }
 }
