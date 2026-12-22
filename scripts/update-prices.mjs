@@ -59,7 +59,7 @@ async function get(url, tries = 3) {
 }
 async function productUrls(log) {
   for (const start of SITEMAPS) try {
-    const xml = await get(start), locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]);
+      const xml = await get(start), locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]);
     let urls = locs.filter(u => u.includes("/produkt/"));
     if (!urls.length) for (const part of locs.filter(u => /\.xml/.test(u) && /product|produkt/i.test(u))) urls.push(...[...(await get(part)).matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]).filter(u => u.includes("/produkt/")));
     log.push(`${start}: ${xml.length} Zeichen, ${locs.length} Einträge, ${urls.length} Produkte${urls.length ? "" : `; Anfang: ${xml.slice(0, 200).replace(/\s+/g, " ")}; Beispiele: ${locs.slice(0, 6).join(" ")}`}`);
