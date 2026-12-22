@@ -52,19 +52,22 @@ async function get(url, tries = 3) {
       const res = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(30000) });
       const text = await res.text();
       if (res.ok) return text;
-      if (i >= tries || res.status === 404) throw new Error(`${res.status} ${res.headers.get("content-type")} ${text.slice(0, 160).replace(/\s+/g, " ")}`);
-    } catch (e) { if (i >= tries || /^Error: 404/.test(String(e))) throw e; }
+      if (i >= tries || res.status < 500) throw new Error(`${res.status} ${res.headers.get("content-type")} ${text.slice(0, 160).replace(/\s+/g, " ")}`);
+    } catch (e) { if (i >= tries || /^Error: 4/.test(String(e))) throw e; }
     await new Promise(r => setTimeout(r, 4000 * i));
   }
 }
 async function productUrls(log) {
   for (const start of SITEMAPS) try {
-      const xml = await get(start), locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]);
+    const xml = await get(start), locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]);
     let urls = locs.filter(u => u.includes("/produkt/"));
     if (!urls.length) for (const part of locs.filter(u => /\.xml/.test(u) && /product|produkt/i.test(u))) urls.push(...[...(await get(part)).matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]).filter(u => u.includes("/produkt/")));
     log.push(`${start}: ${xml.length} Zeichen, ${locs.length} Einträge, ${urls.length} Produkte${urls.length ? "" : `; Anfang: ${xml.slice(0, 200).replace(/\s+/g, " ")}; Beispiele: ${locs.slice(0, 6).join(" ")}`}`);
     if (urls.length) return urls;
-  } catch (e) { log.push(`${start}: ${e.message}`); }
+  } catch (e) {
+    log.push(`${start}: ${e.message}`);
+    if (e.message.startsWith("403")) break; // the shop says no: respect that and try again next week
+  }
   return [];
 }
 
@@ -73,6 +76,7 @@ async function main() {
   const [sources, catalog, previous] = await Promise.all([json("sources.json"), json("catalog.json"), json("prices.json").catch(() => null)]);
   const today = new Date().toISOString().slice(0, 10), log = [], found = {};
   const urls = (await productUrls(log)).map(url => ({ url, slug: decodeURIComponent(url.split("/produkt/")[1] || "") }));
+  if (!urls.length) { console.error(log.join("\n") + "\n::error::Aldi Süd liefert gerade keine Produktliste. Die bisherigen Preise bleiben unverändert."); process.exit(1); }
   const rules = Object.entries(sources).filter(([id]) => catalog[id]);
   for (const [id, rule] of rules) {
     const pages = urls.filter(u => rule.slugs.some(s => u.slug.startsWith(s))).slice(0, 4);

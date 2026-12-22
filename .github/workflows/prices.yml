@@ -2,10 +2,7 @@ name: Preise aktualisieren
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 3 * * 1" # jeden Montag früh
-  push:
-    branches: [main]
-    paths: ["scripts/update-prices.mjs", "prices/sources.json", ".github/workflows/prices.yml"]
+    - cron: "17 3 * * 1" # jeden Montag früh, nicht öfter: häufige Abrufe weist Aldi ab
 permissions:
   contents: write
 concurrency: preise
