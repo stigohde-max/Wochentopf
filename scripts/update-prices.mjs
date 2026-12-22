@@ -94,12 +94,18 @@ async function main() {
       } catch (e) { log.push(`${id}: ${e.message}`); }
     }
   }
+  // products without a rule: articles whose name contains ours, as ideas for sources.json
+  const plain = t => t.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss");
+  const ideas = Object.fromEntries(Object.keys(catalog).filter(id => !sources[id]).map(id => {
+    const stem = plain(catalog[id].name).match(/[a-z]{4,}/)?.[0].replace(/(en|n|s)$/, "");
+    return [id, urls.filter(u => stem && new RegExp(`(^|-)${stem}`).test(u.slug)).map(u => u.slug.replace(/-0{6,}\d+$/, "")).sort((x, y) => x.length - y.length).slice(0, 8)];
+  }));
   const n = Object.keys(found).length;
   console.log(log.join("\n") + `\n${n} von ${rules.length} Preisen gefunden`);
   if (n < rules.length * MIN_SHARE) { console.error("::error::Zu wenige Preise gefunden. Die bisherigen Preise bleiben unverändert."); process.exit(1); }
   const items = merge(previous, found, today);
   const save = (f, data) => writeFile(new URL(`../prices/${f}`, import.meta.url), JSON.stringify(data, null, 1) + "\n");
   await save("prices.json", { updated: new Date().toISOString(), source: "aldi-sued.de", count: Object.keys(items).length, items });
-  await save("report.json", { at: new Date().toISOString(), found: n, of: rules.length, kept: Object.keys(items).length - n, log });
+  await save("report.json", { at: new Date().toISOString(), found: n, of: rules.length, kept: Object.keys(items).length - n, log, ideas });
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) await main();
