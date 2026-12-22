@@ -2,28 +2,29 @@ name: Preise aktualisieren
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 3 * * 1"   # jeden Montag früh
+    - cron: "17 3 * * 1" # jeden Montag früh
   push:
     branches: [main]
-    paths: ["scripts/update-prices.mjs", "prices/sources.json", "prices/catalog.json", ".github/workflows/prices.yml"]
+    paths: ["scripts/update-prices.mjs", "prices/sources.json", ".github/workflows/prices.yml"]
 permissions:
   contents: write
+concurrency: preise
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
       - run: node scripts/update-prices.mjs
-        env:
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-      - name: Ergebnis speichern
+      - run: node build.mjs # neue Preise auch in die App-Datei, für den ersten Start ohne Netz
+      - name: Speichern
         run: |
           git config user.name "Wochentopf Preis-Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add prices
-          git diff --cached --quiet || git commit -m "Preise aktualisiert"
+          git add prices index.html sw.js
+          git diff --cached --quiet && exit 0
+          git commit -m "Preise aktualisiert"
           git pull --rebase origin main
           git push

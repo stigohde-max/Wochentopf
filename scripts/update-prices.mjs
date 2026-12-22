@@ -1,73 +1,105 @@
-// Holt aktuelle Preise von den Produktseiten bei Aldi Süd und schreibt prices/prices.json für die App.
-// Läuft jeden Montag auf GitHub Actions (.github/workflows/prices.yml). robots.txt von aldi-sued.de erlaubt das Abrufen der Produktseiten.
+// Collects current prices from the Aldi Süd product pages and writes prices/prices.json for the app.
+// Runs every Monday (.github/workflows/prices.yml). robots.txt of aldi-sued.de allows fetching the product pages.
+//
+// The app must never lose good prices: what isn't found keeps its last price for up to MAX_AGE days,
+// and if far too little is found the job fails without writing, so GitHub reports it by e-mail.
 import { readFile, writeFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
 
-const UA = { "User-Agent": "Mozilla/5.0 (compatible; Wochentopf-Preisabruf/1.0; +https://github.com/stigohde-max/Wochentopf)" };
-const sleep = ms => new Promise(r => setTimeout(r, ms));
-const sources = JSON.parse(await readFile("prices/sources.json", "utf8"));
-const catalog = JSON.parse(await readFile("prices/catalog.json", "utf8"));
-let previous = {};
-try { previous = JSON.parse(await readFile("prices/prices.json", "utf8")).items || {}; } catch {}
+const HEADERS = { "User-Agent": "Mozilla/5.0 (compatible; Wochentopf-Preisabruf/2.0; +https://github.com/stigohde-max/Wochentopf)", "Accept-Language": "de-DE" };
+const SITEMAPS = ["https://www.aldi-sued.de/sitemap_products.xml", "https://www.aldi-sued.de/sitemap.xml"];
+const MAX_AGE = 70, MIN_SHARE = 0.5;
 
-// all product URLs from the sitemap
-const sm = await (await fetch("https://www.aldi-sued.de/sitemap_products.xml", { headers: UA })).text();
-const urls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
-const slugOf = u => u.replace(/^https:\/\/www\.aldi-sued\.de\/produkt\//, "");
-
-// grams (or ml) in a product name like "Speisequark Magerstufe 500 g" or "Riegel 3 x 45 g"
-function gramsOf(text) {
-  const t = text.replace(/,/g, ".");
+// grams or millilitres in a name like "Speisequark 500 g" or "Riegel 3 x 45 g"
+export function gramsOf(text) {
+  const t = text.replace(/,/g, "."), unit = (v, u) => v * (/^(kg|l)$/i.test(u) ? 1000 : 1);
   const multi = t.match(/(\d+)\s*x\s*(\d+(?:\.\d+)?)\s*(kg|g|ml|l)\b/i);
-  const unit = (v, u) => ({ kg: 1000, g: 1, l: 1000, ml: 1 })[u.toLowerCase()] * v;
-  if (multi) return +multi[1] * unit(+multi[2], multi[3]);
-  const all = [...t.matchAll(/(\d+(?:\.\d+)?)\s*(kg|g|ml|l)\b/gi)];
-  if (!all.length) return null;
-  const last = all.at(-1);
-  return unit(+last[1], last[2]);
+  if (multi) return multi[1] * unit(+multi[2], multi[3]);
+  const last = [...t.matchAll(/(\d+(?:\.\d+)?)\s*(kg|g|ml|l)\b/gi)].at(-1);
+  return last ? unit(+last[1], last[2]) : null;
 }
-
-async function product(url) {
-  const html = await (await fetch(url, { headers: UA })).text();
-  for (const m of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+// price from the schema.org data every product page carries
+export function readProduct(html) {
+  for (const [, json] of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
     try {
-      const j = JSON.parse(m[1]);
-      if (j["@type"] === "Product" && j.offers?.price) return { name: j.name, price: +j.offers.price, available: !/OutOfStock/.test(j.offers.availability || "") };
-    } catch {}
+      for (const j of [JSON.parse(json)].flat()) {
+        const offer = [j.offers].flat()[0];
+        if (j["@type"] === "Product" && +offer?.price > 0) return { name: j.name, price: +offer.price };
+      }
+    } catch { /* another script block */ }
   }
   return null;
 }
-
-const items = {}, log = [];
-for (const [pid, rule] of Object.entries(sources)) {
-  if (pid.startsWith("_") || !catalog[pid]) continue;
-  const cands = urls.filter(u => rule.slugs.some(s => slugOf(u).startsWith(s)));
-  let best = null;
-  for (const url of cands.slice(0, 4)) {
-    await sleep(400);
-    let p = null;
-    try { p = await product(url); } catch (e) { log.push(`${pid}: Fehler bei ${url}: ${e}`); }
-    if (!p) { log.push(`${pid}: kein Preis auf ${url}`); continue; }
-    let ours;
-    if (rule.pack) ours = p.price;
-    else if (rule.pieces) ours = p.price / (rule.pieces * rule.pieceG) * catalog[pid].size;
-    else {
-      const g = gramsOf(p.name) || gramsOf(slugOf(url).replace(/-/g, " "));
-      if (!g) { log.push(`${pid}: keine Menge in "${p.name}"`); continue; }
-      ours = p.price / g * catalog[pid].size;
-    }
-    ours = Math.round(ours * 100) / 100;
-    if (!best || ours < best.price) best = { price: ours, aldi: { name: p.name, price: p.price, url } };
+export function convert(found, slug, rule, pack) {
+  if (rule.pack) return found.price;
+  const grams = rule.pieces ? rule.pieces * rule.pieceG : gramsOf(found.name) || gramsOf(slug.replace(/-/g, " "));
+  return grams ? Math.round(found.price / grams * pack * 100) / 100 : null;
+}
+// today's finds win, older prices stay until they are too old
+export function merge(previous, found, today) {
+  const items = {};
+  for (const [id, old] of Object.entries(previous?.items || {})) {
+    const seen = old.seen || previous.updated.slice(0, 10);
+    if ((new Date(today) - new Date(seen)) / 864e5 <= MAX_AGE) items[id] = { ...old, seen };
   }
-  if (!best) { log.push(`${pid}: nicht gefunden (${cands.length} Kandidaten)`); continue; }
-  // plausibility: more than 2.5x off the app's estimate usually means a wrong match
-  const ratio = best.price / catalog[pid].base;
-  if (ratio > 2.5 || ratio < 0.3) { log.push(`${pid}: verworfen, ${best.price} € statt etwa ${catalog[pid].base} € (${best.aldi.name})`); continue; }
-  const old = previous[pid]?.price;
-  items[pid] = { ...best, changed: old && old !== best.price ? old : undefined };
+  for (const id in found) items[id] = { ...found[id], seen: today };
+  return items;
 }
 
-const out = { updated: new Date().toISOString(), source: "Aldi Süd, Produktseiten auf aldi-sued.de", count: Object.keys(items).length, items };
-await writeFile("prices/prices.json", JSON.stringify(out, null, 1));
-await writeFile("prices/report.json", JSON.stringify({ at: out.updated, found: out.count, of: Object.keys(sources).length - 1, log }, null, 2));
-console.log(`${out.count} Preise aktualisiert`);
-log.forEach(l => console.log(l));
+async function get(url, tries = 3) {
+  for (let i = 1; ; i++) {
+    try {
+      const res = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(30000) });
+      const text = await res.text();
+      if (res.ok) return text;
+      if (i >= tries || res.status === 404) throw new Error(`${res.status} ${res.headers.get("content-type")} ${text.slice(0, 160).replace(/\s+/g, " ")}`);
+    } catch (e) { if (i >= tries || /^Error: 404/.test(String(e))) throw e; }
+    await new Promise(r => setTimeout(r, 4000 * i));
+  }
+}
+async function productUrls(log) {
+  for (const start of SITEMAPS) try {
+    const xml = await get(start), locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]);
+    let urls = locs.filter(u => u.includes("/produkt/"));
+    if (!urls.length) for (const part of locs.filter(u => /\.xml/.test(u) && /product|produkt/i.test(u))) urls.push(...[...(await get(part)).matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]).filter(u => u.includes("/produkt/")));
+    log.push(`${start}: ${xml.length} Zeichen, ${locs.length} Einträge, ${urls.length} Produkte${urls.length ? "" : `; Anfang: ${xml.slice(0, 200).replace(/\s+/g, " ")}; Beispiele: ${locs.slice(0, 6).join(" ")}`}`);
+    if (urls.length) return urls;
+  } catch (e) { log.push(`${start}: ${e.message}`); }
+  return [];
+}
+
+async function main() {
+  const json = async f => JSON.parse(await readFile(new URL(`../prices/${f}`, import.meta.url), "utf8"));
+  const [sources, catalog, previous] = await Promise.all([json("sources.json"), json("catalog.json"), json("prices.json").catch(() => null)]);
+  const today = new Date().toISOString().slice(0, 10), log = [], found = {};
+  const urls = (await productUrls(log)).map(url => ({ url, slug: decodeURIComponent(url.split("/produkt/")[1] || "") }));
+  const rules = Object.entries(sources).filter(([id]) => catalog[id]);
+  for (const [id, rule] of rules) {
+    const pages = urls.filter(u => rule.slugs.some(s => u.slug.startsWith(s))).slice(0, 4);
+    if (!pages.length) {
+      // the article may have a new name: show what looks alike, so sources.json can be updated
+      const words = rule.slugs[0].split("-").filter(w => w.length > 4 && !/^\d/.test(w)).slice(-3);
+      const near = urls.filter(u => words.length && words.filter(w => u.slug.includes(w)).length >= Math.min(2, words.length)).slice(0, 4).map(u => u.slug);
+      log.push(`${id}: nicht im Sortiment${near.length ? `, ähnlich: ${near.join(", ")}` : ""}`);
+      continue;
+    }
+    for (const { url, slug } of pages) {
+      await new Promise(r => setTimeout(r, 400)); // be polite
+      try {
+        const p = readProduct(await get(url)), price = p && convert(p, slug, rule, catalog[id].size);
+        if (!price) { log.push(`${id}: kein Preis auf ${slug}`); continue; }
+        const ratio = price / catalog[id].base;
+        if (ratio > 2.5 || ratio < 0.3) { log.push(`${id}: verworfen, ${price} € statt etwa ${catalog[id].base} € (${p.name})`); continue; }
+        if (!found[id] || price < found[id].price) found[id] = { price, aldi: { name: p.name, price: p.price, url } };
+      } catch (e) { log.push(`${id}: ${e.message}`); }
+    }
+  }
+  const n = Object.keys(found).length;
+  console.log(log.join("\n") + `\n${n} von ${rules.length} Preisen gefunden`);
+  if (n < rules.length * MIN_SHARE) { console.error("::error::Zu wenige Preise gefunden. Die bisherigen Preise bleiben unverändert."); process.exit(1); }
+  const items = merge(previous, found, today);
+  const save = (f, data) => writeFile(new URL(`../prices/${f}`, import.meta.url), JSON.stringify(data, null, 1) + "\n");
+  await save("prices.json", { updated: new Date().toISOString(), source: "aldi-sued.de", count: Object.keys(items).length, items });
+  await save("report.json", { at: new Date().toISOString(), found: n, of: rules.length, kept: Object.keys(items).length - n, log });
+}
+if (process.argv[1] === fileURLToPath(import.meta.url)) await main();
